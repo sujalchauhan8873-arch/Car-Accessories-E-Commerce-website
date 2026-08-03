@@ -1,0 +1,60 @@
+.card-text{
+    font-family: 'Times New Roman', Times, serif    ;
+}
+.card{
+    border-radius: 10px;
+    border: 0px solid black;
+    color: white;
+    margin-left: 8px;
+    margin-right: 8px;
+    margin-top: 8px;
+
+}
+.card:hover{
+    box-shadow: 10px 10px 10px  gray;
+     -webkit-text-stroke: .5px black;
+     color: black;
+     transition: .2s;
+     margin-left: 0px;
+     margin-right: 0px;
+     margin-top: 0px;
+
+}
+.product{
+    background-color: rgb(236, 225, 70);
+}
+.product:hover{
+    background-color: rgb(236, 225, 70);
+    transition: .2s;
+    
+
+}
+
+.category{
+    background-color: rgb(81, 81, 238);
+    
+
+}
+.category:hover{
+    background-color: rgb(81, 81, 238);
+    transition: .2s;
+
+}
+
+.user{
+    background-color: rgb(229, 79, 50);
+}
+.user:hover{
+    background-color: rgb(229, 79, 50);
+    transition: .2s;
+
+}
+
+.order{
+    background-color: rgb(104, 91, 91);
+}
+.order:hover{
+    background-color: rgb(104, 91, 91);
+    transition: .2s;
+
+}
